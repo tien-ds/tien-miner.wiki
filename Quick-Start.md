@@ -2,7 +2,7 @@
 ```
 power rate = K1  T + K2  TU +K3  F+K4C
 ```
-## cloud miner or super miner：
+## Cloud miner or Super miner：
 ```
 power rate = K1  T + K2  TU +K3  F + K4C+ K5R + K6I
 ```
