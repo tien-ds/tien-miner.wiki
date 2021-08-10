@@ -7,4 +7,4 @@
 ```
 ./miner -data /mnt -size 100GB
 ```
-# 
+> The above command changes the space to 100G
