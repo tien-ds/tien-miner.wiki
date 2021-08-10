@@ -16,3 +16,5 @@ Due to the decentralized storage node, the nodes are distributed all over the wo
    * [windows](windows-build)
 3. [Quick Start](quick-start)
 4. [Mining rules](Mining-rules)
+   * [Reward Distribution](Reward-Distribution)
+   * [Mortgage and Punishment](Mortgage-and-Punishment)
