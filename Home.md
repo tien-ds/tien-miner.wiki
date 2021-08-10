@@ -14,3 +14,4 @@ Due to the decentralized storage node, the nodes are distributed all over the wo
 2. [Build](build-prebuild)
    * [linux](linux-build)
    * [windows](windows-build)
+3. [Quick Start](quick-start)
