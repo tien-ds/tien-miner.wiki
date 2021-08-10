@@ -24,4 +24,4 @@ Due to the decentralized storage node, the nodes are distributed all over the wo
    * [Reward Distribution](Reward-Distribution)
    * [Mortgage and Punishment](Mortgage-and-Punishment)
    * [Power Rate](Power-Rate)
-5. [miner api](miner-api)
+5. [Miner api](miner-api)
