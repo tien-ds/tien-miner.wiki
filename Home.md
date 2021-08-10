@@ -1,1 +1,8 @@
-Welcome to the tien-miner wiki!
+# Safety
+Each file is encrypted, and each file is automatically split into multiple small files by 1MB, which are randomly stored in different nodes. And each small file is saved in the system 6 copies, so that the decentralized way is very effective to protect your files from being attacked.
+
+# Privacy protection
+Each file is automatically encrypted, stored in hash mode, and verified and stored in the same encryption verification method as Ethereum.
+
+# High availability
+Due to the decentralized storage node, the nodes are distributed all over the world, and the file can automatically complete the corresponding number of copies when the node stops.
