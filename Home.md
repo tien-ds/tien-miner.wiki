@@ -9,8 +9,8 @@ Due to the decentralized storage node, the nodes are distributed all over the wo
 
 # Menu
 1. [Install](install)
-   * [linux](linux)
-   * [winodws](windows)
+   * [linux](install-linux)
+   * [winodws](install-windows)
 2. [Build](build-prebuild)
    * [linux](linux-build)
    * [windows](windows-build)
