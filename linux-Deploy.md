@@ -1,7 +1,3 @@
-# 1.Address binding
-```
-./miner -bind 0x8794166b834b899e5e4719a87ae0e1c05a5a5a67
-```
-- Use the app to create an address
-- This is the login address
-- This is the reward address
+### 1.You can download the compiled binary file directly from GitHub
+[miner v0.1.0](https://github.com/tien-ds/tien-miner/releases/tag/v0.1.0)
+### 2.You can download the code from the source code and compile it yourself
