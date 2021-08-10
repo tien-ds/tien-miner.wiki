@@ -20,6 +20,8 @@ Due to the decentralized storage node, the nodes are distributed all over the wo
       * [Router Configuration](Router-Configuration)
       * [System Mortgage](System-Mortgage) 
    * [Cloud Miner](cloud-miner)
+      * [Linux Deploy](linux-Deploy)
+      * [Miner Address binding](Miner-Address-binding) 
 4. [Mining rules](Mining-rules)
    * [Reward Distribution](Reward-Distribution)
    * [Mortgage and Punishment](Mortgage-and-Punishment)
