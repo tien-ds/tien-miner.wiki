@@ -15,3 +15,4 @@ Due to the decentralized storage node, the nodes are distributed all over the wo
    * [linux](linux-build)
    * [windows](windows-build)
 3. [Quick Start](quick-start)
+4. [Mining rules](Mining-rules)
