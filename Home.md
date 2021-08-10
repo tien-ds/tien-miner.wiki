@@ -17,6 +17,8 @@ Due to the decentralized storage node, the nodes are distributed all over the wo
 3. [Quick Start](quick-start)
    * [Miner Type](miner-type)
    * [Home Miner](home-miner)
+      * [Router Configuration](Router-Configuration)
+      * [System Mortgage](System-Mortgage) 
    * [Cloud Miner](cloud-miner)
 4. [Mining rules](Mining-rules)
    * [Reward Distribution](Reward-Distribution)
