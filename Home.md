@@ -23,6 +23,7 @@ Due to the decentralized storage node, the nodes are distributed all over the wo
       * [Linux Deploy](linux-Deploy)
       * [Miner Address binding](Miner-Address-binding) 
       * [Change Space Size](Change-Space-Size) 
+      * [Change Miner Work Directory](Change-Miner-Work-Directory) 
 4. [Mining rules](Mining-rules)
    * [Reward Distribution](Reward-Distribution)
    * [Mortgage and Punishment](Mortgage-and-Punishment)
