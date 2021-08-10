@@ -6,3 +6,6 @@ Each file is automatically encrypted, stored in hash mode, and verified and stor
 
 # High availability
 Due to the decentralized storage node, the nodes are distributed all over the world, and the file can automatically complete the corresponding number of copies when the node stops.
+
+# Menu
+1. [Install](bbbb)
