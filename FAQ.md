@@ -9,3 +9,6 @@
 
 ## 4.Can access to files be accelerated?
 > Yes, We are decentralized, there are a lot of nodes, you can use the node closest to you.
+
+## 5.Do you need gas?
+> No, Everything related to mining is free.
