@@ -10,10 +10,8 @@ Due to the decentralized storage node, the nodes are distributed all over the wo
 # Menu
 1. [Install](install)
    * [linux](install-linux)
-   * [winodws](install-windows)
 2. [Build](build-prebuild)
    * [linux](linux-build)
-   * [windows](windows-build)
 3. [Quick Start](quick-start)
    * [Miner Type](miner-type)
    * [Home Miner](home-miner)
