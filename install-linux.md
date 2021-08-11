@@ -11,3 +11,7 @@ go build -x -tags main github.com/ds/depaas/cmd/miner
 ```
 ./miner
 ```
+### Run with daemon
+```
+nohup ./miner > miner.log &
+```
